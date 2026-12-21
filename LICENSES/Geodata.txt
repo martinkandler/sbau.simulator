@@ -1,0 +1,25 @@
+Deutschland Unlimited 0.0.5 – geospatial source / derived database
+© OpenStreetMap contributors (https://www.openstreetmap.org/copyright)
+OSM database: Open Database License (ODbL) v1.0, https://opendatacommons.org/licenses/odbl/1-0/
+Database contents: https://opendatacommons.org/licenses/dbcl/1-0/
+dresden-source.geojson = selected source OSM geometry clipped to region, WGS84.
+connected-road-graph.json = selected connected surface road graph, game metres, EPSG:3035 / scale 1:20.
+Both OSM-derived data files and world/geo tile data are offered under ODbL 1.0, without DRM.
+OSM extract source: https://download.bbbike.org/osm/bbbike/Dresden/Dresden.osm.pbf
+Downloaded 2026-12-16; HTTP last-modified 2026-12-12 16:47:56 GMT.
+PBF SHA256: 3658690b4b17494034292ef959561afe1d3036d6f08794b438c7a7bdc89bc315
+Full PBF not included; only selected, clipped ODbL data and full game-derived data included.
+germany-source.geojson = Natural Earth admin 0 countries, 1:50m, public domain
+https://www.naturalearthdata.com/about/terms-of-use/
+https://raw.githubusercontent.com/nvkelso/natural-earth-vector/master/geojson/ne_50m_admin_0_countries.geojson
+Original download 2026-12-16. Country boundary is generalized, not survey-grade.
+Transformation tool: tools/import-geodata.py, Python 3, GDAL/OGR/OSR and Numpy. 
+Game code and 3D assets are separate from the ODbL databases.
+Original Natural Earth GeoJSON SHA256: 3e458fc036ad0a66411f2c1e6cac49c5d7bfb81cb1123bc513b22511a2b7fdeb
+Clipped OSM snapshot SHA256: 769cb8d7835d2a0cfca58743de9bb10cd82d798db0b7194d6d5ed78b67ee9e08
+
+Deutschland Unlimited 0.1.0 – routing
+world/geo/routes.json is the ordered geometry of connected-road-graph.json, under the same ODbL 1.0 terms. © OpenStreetMap contributors.
+The complete graph is included in world/geo/odbl-source.zip. The geometry-only export can be reproduced with tools/roads.mjs in the source package.
+
+0.2.0 – streets.json is a selection of smoothed street circuits derived from the OSM road graph, licensed under ODbL 1.0. See world/geo/odbl-source.zip for data and tools/districts.ts.
