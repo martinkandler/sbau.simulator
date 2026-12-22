@@ -1,0 +1,54 @@
+sbau.simulator 0.5.0 | Herkunft der neuen Spielmedien | 22.12.2026
+
+Alle folgenden Modelle, Texturen und das Himmelspanorama stammen von Poly Haven.
+Asset-Lizenz CC0 1.0 gemäß https://polyhaven.com/license
+Text unter https://creativecommons.org/publicdomain/zero/1.0/
+
+https://polyhaven.com/a/metal_toolbox  Mateusz Sadek
+https://polyhaven.com/a/tool_cart  Savva Zakharov
+https://polyhaven.com/a/barrel_03  Serhii Khromov
+https://polyhaven.com/a/modern_wooden_cabinet  Patrik Pangerl
+https://polyhaven.com/a/wooden_crate_01  James Ray Cock
+https://polyhaven.com/a/asphalt_02  
+https://polyhaven.com/a/gravel_concrete_02  
+https://polyhaven.com/a/brown_mud_leaves_01  
+https://polyhaven.com/a/aerial_grass_rock  
+https://polyhaven.com/a/red_brick_03  
+https://polyhaven.com/a/roof_tiles_14  
+https://polyhaven.com/a/plastered_wall_02  
+https://polyhaven.com/a/kloppenheim_06_puresky  
+
+glTF-Modelle mit eingebetteten, verkleinerten Texturen als GLB verpackt.
+Materialien als Helligkeits- und Normalenkarten mit 1024 Pixel Kantenlänge.
+Himmel aus dem oberen Halbbild der tonemapped Fassung, mit der virtuellen
+Hohenmark-Silhouette im Spiel überblendet.
+
+Umgebungsaufnahmen und Schritte | CC0 1.0 laut Quellenverzeichnis
+https://github.com/BrenoBertucci/Terrarium/blob/main/assets/audio/CREDITS.md
+Audiodateien von https://github.com/BrenoBertucci/Terrarium/tree/main/assets/audio
+Kurze Ausschnitte für lokale Audiowiedergabe, teils auf Mono gemischt,
+im Pegel angepasst und in MP3 konvertiert.
+
+crickets.mp3  Wolfgang_  https://opengameart.org/content/crickets-ambient-noise-loopable
+birds.mp3  isaiah658  https://opengameart.org/content/ambient-bird-sounds
+rain.mp3  Ylmir  https://opengameart.org/content/rain-loopable
+water.mp3  rubberduck  https://opengameart.org/content/100-cc0-sfx-2
+wind.mp3  Luke.RUSTLTD  https://opengameart.org/content/wind1
+forest.mp3  TinyWorlds  https://opengameart.org/content/forest-ambience
+waves.mp3  RandomMind  https://opengameart.org/content/sea-and-river-wave-sounds
+town.mp3  craigsmith  https://freesound.org/people/craigsmith/sounds/675073/
+indoor.mp3  Littleboot  https://freesound.org/people/Littleboot/sounds/147300/
+grass.mp3  Fantozzi (submitted by qubodup)  https://opengameart.org/content/fantozzis-footsteps-grasssand-stone
+
+Deutsche Dialoge | eigene Texte, offline mit Piper erzeugt
+Stimme de_DE-thorsten-medium. Der zugrunde liegende Sprachdatensatz
+Thorsten-Voice ist laut Modellkarte CC0. Ausgeliefert werden die vertonten
+Sätze. Im Spiel werden keine Texte oder Sprachdaten an einen Dienst gesendet.
+https://huggingface.co/rhasspy/piper-voices/blob/main/de/de_DE/thorsten/medium/MODEL_CARD
+https://github.com/thorstenMueller/Thorsten-Voice
+
+Musikstück „Schichtbeginn“, Motor-, Verkehrs-, Hydraulik-, Zug-, Schalt-
+und Werkstattklänge sind synthetische Eigenproduktionen für das Spiel.
+Die Hupe wird im Browser erzeugt. Die Fahrzeugmodelle und die Talbahn
+sind Projektgeometrie. Unternehmens- und Spielzeichen wurden bereitgestellt.
+Die CC0-Angabe bezieht sich nur auf die oben entsprechend ausgewiesenen Medien.
