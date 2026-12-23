@@ -52,3 +52,78 @@ und Werkstattklänge sind synthetische Eigenproduktionen für das Spiel.
 Die Hupe wird im Browser erzeugt. Die Fahrzeugmodelle und die Talbahn
 sind Projektgeometrie. Unternehmens- und Spielzeichen wurden bereitgestellt.
 Die CC0-Angabe bezieht sich nur auf die oben entsprechend ausgewiesenen Medien.
+
+sbau.simulator 0.7.0 | Maschinen und Erdbau | 22.12.2026
+
+Maschinen von tevy | CC0 1.0
+https://tevy.dev/models/excavator/v1/lod0.glb     models/exc7.glb
+https://tevy.dev/models/wheel-loader/v1/lod0.glb  models/rad7.glb
+https://tevy.dev/models/dump-truck/v1/lod0.glb    models/dumper7.glb
+Geometrie dekomprimiert, Texturen in JPEG mit 1024 bzw. 512 Pixeln
+umgewandelt und in GLB eingebettet. Glas und Bewegungen angepasst.
+Animationen, Anbaugeräte und ergänzende Aufbauten aus dem Spielcode.
+
+Gelände von Poly Haven | CC0 1.0
+https://polyhaven.com/a/gravel_ground_01   material/gravel.jpg
+https://polyhaven.com/a/brown_mud_03       material/soil.jpg
+Farbtexturen, verkleinert bzw. als JPEG ausgegeben.
+
+Joseph SARDIN, BigSoundBank | CC0 1.0
+Mechanical digger, Nr. 0804
+https://bigsoundbank.com/mechanical-digger-s0804.html
+audio/aushub.mp3 | Ausschnitt, in Mono überblendet und konvertiert.
+
+audio/team0.mp3 bis audio/team10.mp3
+Eigene Texte, lokal synthetisiert mit de_DE-thorsten-medium wie oben.
+CC0-Lizenztext unter https://creativecommons.org/publicdomain/zero/1.0/
+
+sbau.simulator 0.8.0 | Hohenmark in neuem Licht | 23.12.2026
+
+Die folgenden externen Dateien sind unter CC0 1.0 freigegeben.
+Sie liegen lokal im Spiel. Die Unternehmenszeichen sind davon ausgenommen.
+https://creativecommons.org/publicdomain/zero/1.0/
+
+tevy | https://tevy.dev/models
+Diese Ausgabe verwendet die Geometrie in Metermaß, dekomprimiert die
+Meshopt-Daten und ersetzt KTX2 durch eingebettete JPEG- oder PNG-Bilder.
+Für Bäume bleiben die Deckkraftmasken erhalten. Farbanpassungen,
+Beschilderung, Licht und Gelenksteuerung übernimmt das Spiel.
+
+https://tevy.dev/models/apartment-block/v2/lod0.glb
+https://tevy.dev/models/casual-walker/v1/lod0.glb
+https://tevy.dev/models/cement-mixer-truck/v1/lod0.glb
+https://tevy.dev/models/city-bicycle/v1/lod0.glb
+https://tevy.dev/models/city-bus/v1/lod0.glb
+https://tevy.dev/models/corner-shop-block/v2/lod0.glb
+https://tevy.dev/models/delivery-van/v1/lod0.glb
+https://tevy.dev/models/estate-car/v1/lod0.glb
+https://tevy.dev/models/european-beech/v1/lod0.glb
+https://tevy.dev/models/forklift/v1/lod0.glb
+https://tevy.dev/models/glass-bus-shelter/v1/lod0.glb
+https://tevy.dev/models/railway-station/v2/lod0.glb
+https://tevy.dev/models/road-worker/v1/lod0.glb
+https://tevy.dev/models/scots-pine/v1/lod0.glb
+https://tevy.dev/models/silver-birch/v1/lod0.glb
+https://tevy.dev/models/workshop-building/v2/lod0.glb
+https://tevy.dev/models/wrapped-pallet-load/v1/lod0.glb
+
+Hanse- und Universitätsstadt Rostock | Verkehrszeichen, unverändert
+https://github.com/rostock/3DModels/tree/main/Verkehrszeichen
+https://github.com/rostock/3DModels/blob/main/LICENSE
+Lizenztext in Rostock-CC0.txt
+Dateinamen im Spiel erhalten das Präfix hro-.
+Zeichen 123, 205, 224, 250, 274-30, 306, 314
+
+Poly Haven | https://polyhaven.com/license
+Texturen in material/v8 als JPEG mit 1024 oder 512 Pixeln.
+Das HDR-Panorama wurde in sechs JPG-Flächen zu je 256 Pixeln umgerechnet.
+https://polyhaven.com/a/brown_mud_03
+https://polyhaven.com/a/cobblestone_pavement
+https://polyhaven.com/a/concrete_wall_004
+https://polyhaven.com/a/grass_path_2
+https://polyhaven.com/a/gravel_ground_01
+https://polyhaven.com/a/leaves_forest_ground
+https://polyhaven.com/a/pavement_05
+https://polyhaven.com/a/rock_boulder_dry
+https://polyhaven.com/a/sand_01
+https://polyhaven.com/a/kloppenheim_06_puresky
