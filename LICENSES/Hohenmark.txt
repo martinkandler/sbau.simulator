@@ -127,3 +127,45 @@ https://polyhaven.com/a/pavement_05
 https://polyhaven.com/a/rock_boulder_dry
 https://polyhaven.com/a/sand_01
 https://polyhaven.com/a/kloppenheim_06_puresky
+
+0.9.0 · Hohenmark wird lebendig
+Zusätzliche 3D-Modelle von tevy · CC0 1.0
+https://creativecommons.org/publicdomain/zero/1.0/
+Auflösung und Texturformat für lokalen Einsatz bearbeitet. Projektionen für gehoelz.webp aus vier dieser Modelle.
+https://tevy.dev/models/ambulance/v1/lod0.glb
+https://tevy.dev/models/apple-tree/v1/lod0.glb
+https://tevy.dev/models/bilberry-bush/v1/lod0.glb
+https://tevy.dev/models/bracken-fern/v1/lod0.glb
+https://tevy.dev/models/clipped-hedge-end/v1/lod0.glb
+https://tevy.dev/models/clipped-hedge-straight/v1/lod0.glb
+https://tevy.dev/models/concrete-pump-truck/v1/lod0.glb
+https://tevy.dev/models/fuel-station/v2/lod0.glb
+https://tevy.dev/models/hazel-shrub/v1/lod0.glb
+https://tevy.dev/models/lady-fern/v1/lod0.glb
+https://tevy.dev/models/meadow-grass-patch/v1/lod0.glb
+https://tevy.dev/models/park-bench/v1/lod0.glb
+https://tevy.dev/models/police-car/v1/lod0.glb
+https://tevy.dev/models/police-station/v1/lod0.glb
+https://tevy.dev/models/village-church/v2/lod0.glb
+https://tevy.dev/models/village-house/v2/lod0.glb
+https://tevy.dev/models/village-shop/v2/lod0.glb
+https://tevy.dev/models/wildflower-patch/v1/lod0.glb
+Doppelkabine und Vierachser sind eigene Entwürfe für sbau.simulator.
+Die Firmenzeichen der Sächsischen Bau GmbH wurden vom Nutzer bereitgestellt. Sie sind von CC0 ausgenommen.
+
+0.10.0 · Neue Baugruppen
+Im Projekt erzeugte Geometrie in models/v10/ aus tools/anbau10.py und
+tools/hof-fahrzeuge.py. Schienenfahrwerk, Schienenzange, Schnellwechsler,
+Tieflöffel und Räumlöffel sind eigene, fiktive Ausführungen. Keine Übernahme
+von Fahrzeugdateien, Logos, Texturen oder Ton aus den Referenzspielen.
+Nutzungsbedingungen für zuvor enthaltene Medien und die Firmenkennzeichen
+bleiben separat zu beachten. Keine pauschale Freigabe fremder Marken.
+
+
+0.11.0 · Spezialtiefbau · 25.12.2026
+Die Dateien models/v11/{drehbohrer,maekler,autokran,tieflader,bewehrungskorb,spundbohle}.glb
+wurden für das Spiel mit tools/plant11.py und dem GLB-Generator aus
+tools/hof-fahrzeuge.py konstruiert. Eigenständige, fiktive Maschinen,
+keine originalen Herstellerdaten. Firmenzeichen bleiben ausgenommen.
+Die Effekte audio/bohrer.mp3, ramme.mp3 und kette.mp3 wurden aus einem
+für diesen Einsatz synthetisch erzeugten Geräuschband (OpenAI Sound) geschnitten.
